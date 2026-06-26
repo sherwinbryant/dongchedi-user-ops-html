@@ -1,0 +1,20 @@
+{
+  "source": "/Users/shwein_mac/Downloads/懂车帝用户运营体系PPT.zip",
+  "source_width": 1672,
+  "source_height": 941,
+  "target_width": 750,
+  "target_height": 422,
+  "scale": 0.4485645933014354,
+  "pages": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+  ],
+  "slicing": "4 x 4 non-overlapping tiles per page, after global 750px normalization",
+  "asset_count": 128
+}
